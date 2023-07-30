@@ -1,0 +1,12 @@
+Welcome to the docker-pihole-unbound wiki!
+FTLCONF_LOCAL_IPV4=192.168.178.100
+WEBPASSWORD=checkpih0l3
+TZ=Europe/Madrid
+REV_SERVER=true
+REV_SERVER_DOMAIN=local
+REV_SERVER_TARGET=192.168.178.1
+REV_SERVER_CIDR=192.168.178.0/24
+HOSTNAME=pihole
+DOMAIN_NAME=pihole.local
+PIHOLE_WEBPORT=80
+WEBTHEME=default-light
