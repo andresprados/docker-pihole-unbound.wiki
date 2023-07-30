@@ -2,7 +2,7 @@ Welcome to the docker-pihole-unbound wiki!
 
 ```
 FTLCONF_LOCAL_IPV4=192.168.178.100
-WEBPASSWORD=checkpih0l3
+WEBPASSWORD=password
 TZ=Europe/Madrid
 REV_SERVER=true
 REV_SERVER_DOMAIN=local
